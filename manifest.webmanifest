@@ -1,0 +1,1 @@
+{"name": "Sky Q Front in War", "short_name": "Sky Q Front", "start_url": "./index.html", "display": "fullscreen", "orientation": "landscape", "background_color": "#070c14", "theme_color": "#070c14", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
